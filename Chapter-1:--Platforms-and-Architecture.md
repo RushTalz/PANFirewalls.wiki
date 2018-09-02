@@ -26,7 +26,7 @@
 * GlobalProtect: VPN that puts traffic back through the firewall to ensure traffic scanning, traffic visibility and security.
 
 **​Next Gen Firewall Architecture**
-* * Single-Pass Architecture
+* Single-Pass Architecture
 * * Per-Packet Operations:
 * * Traffic Classification with App-Id
 * * User/group mapping
